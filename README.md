@@ -1,6 +1,8 @@
-# AutoClick (macOS)
+# AutoClick Mac — Autoclic para macOS
 
-Aplicación nativa de macOS desarrollada en **Swift / SwiftUI / CoreGraphics** para programar clics automáticos con una interfaz simple, liviana y sin dependencias externas.
+**AutoClick Mac** es una aplicación gratuita y nativa de **autoclic para macOS** (auto clicker para Mac), desarrollada en **Swift / SwiftUI / CoreGraphics**, con una interfaz simple, liviana y sin dependencias externas.
+
+Permite elegir cualquier punto de la pantalla y programar clics automáticos por tiempo, por cantidad o cada cierto intervalo de milisegundos, segundos o minutos.
 
 ## Funcionalidades
 
@@ -22,14 +24,14 @@ Aplicación nativa de macOS desarrollada en **Swift / SwiftUI / CoreGraphics** p
 
 ## Requisitos
 
-- macOS 14.0 o superior
+- macOS 14.0 o superior (Apple Silicon / Intel)
 - Xcode Command Line Tools (`swiftc`, `iconutil`, `codesign`)
 
 ## Compilar y ejecutar
 
 ```bash
-git clone https://github.com/RanuK12/AutoClick.git
-cd AutoClick
+git clone https://github.com/RanuK12/autoclick-mac.git
+cd autoclick-mac
 ./build.sh
 open AutoClick.app
 ```
@@ -49,7 +51,7 @@ La propia app detecta automáticamente el estado del permiso y muestra un botón
 ## Estructura del proyecto
 
 ```text
-AutoClick/
+autoclick-mac/
 ├── Sources/
 │   ├── AutoClickApp.swift      # Entrada de la app, ventana principal y menú
 │   ├── AutoClickModel.swift    # Motor de clics (CGEvent), temporizador y atajos globales
