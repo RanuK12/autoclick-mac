@@ -1,0 +1,8 @@
+# Compiled macOS app bundle & build artifacts
+AutoClick.app/
+.build_iconset/
+*.dSYM/
+
+# macOS metadata
+.DS_Store
+._*
